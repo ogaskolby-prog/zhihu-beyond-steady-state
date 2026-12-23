@@ -1,0 +1,20 @@
+# MATLAB / Simulink build & cache artifacts
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+*.mat
+
+# Generated release archives & self-contained base64 HTMLs
+*.zip
+*_readable.html
+
+# Temporary & OS files
+*.bak
+*.tmp
+*.log
+_tmp*
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+﻿float32 at 50 Hz: in-phase 1.54971738 A/V, quadrature -0.00215541 A/V, rms 1.09581673 A
