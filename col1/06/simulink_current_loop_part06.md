@@ -170,7 +170,7 @@ results = verify_part06_current_loop;
 系列：**稳态之外：电力电子数字控制实战**
 
 - 上一篇：[05 电流环的 PI 参数到底怎么算？——跟踪快，不代表抗扰快](https://zhuanlan.zhihu.com/p/2117241665903670279)
-- 下一篇：[07 PI 明明能消除稳态误差，为什么单相逆变器还需要 PR 控制器？](https://www.zhihu.com/column/c_2117192155835979643)
+- 下一篇：[07 PI 明明能消除稳态误差，为什么单相逆变器还需要 PR 控制器？](https://zhuanlan.zhihu.com/p/2117322480201234090)
 
 参考资料
 

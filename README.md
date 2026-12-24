@@ -18,7 +18,7 @@
 | 04 | 连续 PI 控制器如何变成 DSP 代码？ | [col1/04](col1/04/digital_pi_part04.md) | [第 04 篇](https://zhuanlan.zhihu.com/p/2117206792300250554) |
 | 05 | 电流环的 PI 参数到底怎么算？——跟踪快，不代表抗扰快 | [col1/05](col1/05/current_loop_pi_part05_v2.md) | [第 05 篇](https://zhuanlan.zhihu.com/p/2117241665903670279) |
 | 06 | 同一组 PI，为什么 Simulink 电流环可能比 DSP 少等一拍？ | [col1/06](col1/06/simulink_current_loop_part06.md) | [第 06 篇](https://zhuanlan.zhihu.com/p/2117271513460167573) |
-| 07 | PI 明明能消除稳态误差，为什么单相逆变器还需要 PR 控制器？ | [col1/07](col1/07/pr_voltage_loop_part07.md) | [专栏目录](https://www.zhihu.com/column/c_2117192155835979643) |
+| 07 | PI 明明能消除稳态误差，为什么单相逆变器还需要 PR 控制器？ | [col1/07](col1/07/pr_voltage_loop_part07.md) | [第 07 篇](https://zhuanlan.zhihu.com/p/2117322480201234090) |
 
 ---
 
